@@ -9,7 +9,7 @@
 	},
 	"features": {
 		"ghcr.io/devcontainers-extra/features/poetry:2": {},
-		"ghcr.io/devcontainers/features/docker-in-docker:2": {}
+		"ghcr.io/devcontainers/features/docker-in-docker:": {}
 	}
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
